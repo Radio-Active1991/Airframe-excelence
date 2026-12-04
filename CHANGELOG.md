@@ -1,5 +1,14 @@
 # Release notes
 
+## 0.11.17 — Airships, navigation and performance
+
+- Six editable airship hull parts in **FUS**: Lift Cell and Pressure Gas Tank with 16-, 32- and 64-point cross sections. All 29 catalog entries now include complete native preview paths.
+- Helium and hydrogen in the game simulation, adjustable starting fill, shell mass, pressure storage and signed gas valve commands. Green Center of buoyancy toggle beside the center of mass in the hangar.
+- GPS latitude, longitude and altitude telemetry, plus multi-result 3D vector math and GPS route gates for local navigation and coordinate calculations.
+- Expanded read-only engine, drive and propeller telemetry, including available temperature, pressure and RPM signals. Custom piston layouts now synchronize the selected cylinder cooling type with the hangar benchmark solver.
+- Reduced repeated native work in nozzle painting, bleed setup, axis lookups, gearbox callbacks, gas transfer, buoyancy-marker sampling and Logic Processor passes.
+- Includes the cumulative improvements from the local 0.11.15, 0.11.16 and 0.11.17 test builds. The confirmed gameplay baseline is 0.11.17-test.3.
+
 ## 0.11.14 — Surface finishes and installer support
 
 - Added nine finishes to the stock **Material Type** menu on wings and editable fuselages. Choose tread plate, brushed metal, perforated metal, pebbled leather, velour, technical ceramic, ceramic floor tile, cork or foam rubber.

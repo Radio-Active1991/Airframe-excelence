@@ -1,0 +1,6 @@
+# Airframe Excelence uses the native editable fuselage cross sections.
+display_name=AE Editable Lift Cell
+version=0.2504
+cat=1
+mass=10
+icon=icon.png
