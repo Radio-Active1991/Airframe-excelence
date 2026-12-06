@@ -1,19 +1,257 @@
 {
-  "formatVersion": 1,
-  "id": "airframe-excelence",
+  "formatVersion": 2,
   "name": "Airframe Excelence",
-  "version": "0.11.17",
-  "description": "Aircraft systems, propulsion, graphical controllers and surface finishes for Flyout.",
-  "install": [
+  "version": "0.11.18",
+  "components": [
     {
-      "source": "Mods",
-      "target": "game",
-      "destination": "Mods"
+      "id": "airframe-excelence",
+      "name": "Airframe Excelence - Helper",
+      "version": "0.11.18",
+      "kind": "mod",
+      "install": [
+        {
+          "source": "Core/Mods",
+          "target": "game",
+          "destination": "Mods"
+        }
+      ]
     },
     {
-      "source": "Parts",
-      "target": "localLow",
-      "destination": "Mods/Parts"
+      "id": "airframe-excelence.motors",
+      "name": "Airframe Excelence - Motors",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Motors/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.propulsion",
+      "name": "Airframe Excelence - Turbines, Bleed, Hydraulics and Stability Assist",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Propulsion/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Propulsion/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        },
+        {
+          "source": "Propulsion/Nozzles",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Nozzles"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.gearboxes",
+      "name": "Airframe Excelence - Gearboxes (CVT and Motor Gearbox)",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Gearboxes/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Gearboxes/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.wings",
+      "name": "Airframe Excelence - Wings",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Wings/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.logic",
+      "name": "Airframe Excelence - Logic and Sequence Controllers",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Logic/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Logic/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.guns",
+      "name": "Airframe Excelence - Guns and Magazines",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Guns/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Guns/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.blimps",
+      "name": "Airframe Excelence - Blimps and Gas Systems",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Blimps/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Blimps/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.fueltanks",
+      "name": "Airframe Excelence - Fuel Tanks, Pumps and Valves",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "FuelTanks/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "FuelTanks/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.structures",
+      "name": "Airframe Excelence - Mechanical Parts",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Structures/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Structures/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.rockets",
+      "name": "Airframe Excelence - Rockets and RCS",
+      "version": "0.11.18",
+      "kind": "module",
+      "install": [
+        {
+          "source": "Rockets/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "Rockets/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        },
+        {
+          "source": "Rockets/Mods",
+          "target": "game",
+          "destination": "Mods"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.surfacefinishes",
+      "name": "Airframe Excelence - Surface Finishes Add-on",
+      "version": "0.11.18",
+      "kind": "plugin",
+      "install": [
+        {
+          "source": "SurfaceFinishes/Modules",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Modules"
+        },
+        {
+          "source": "SurfaceFinishes/Mods",
+          "target": "game",
+          "destination": "Mods"
+        }
+      ],
+      "parentMod": "airframe-excelence"
+    },
+    {
+      "id": "airframe-excelence.natonozzles",
+      "name": "Airframe Excelence - NATO Nozzle Pack",
+      "version": "0.11.18",
+      "kind": "plugin",
+      "install": [
+        {
+          "source": "NatoNozzles/Nozzles",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Nozzles"
+        }
+      ],
+      "parentMod": "airframe-excelence.propulsion"
+    },
+    {
+      "id": "airframe-excelence.nonnatonozzles",
+      "name": "Airframe Excelence - Non-NATO Nozzle Pack",
+      "version": "0.11.18",
+      "kind": "plugin",
+      "install": [
+        {
+          "source": "NonNatoNozzles/Nozzles",
+          "target": "game",
+          "destination": "UserData/AirframeExcelence/Nozzles"
+        }
+      ],
+      "parentMod": "airframe-excelence.propulsion"
     }
   ]
 }

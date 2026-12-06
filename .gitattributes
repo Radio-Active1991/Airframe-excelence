@@ -5,3 +5,5 @@
 *.obj text eol=lf
 *.mtl text eol=lf
 *.md text eol=lf
+*.mesh binary
+*.zip binary

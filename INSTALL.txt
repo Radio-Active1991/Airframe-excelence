@@ -1,0 +1,48 @@
+AIRFRAME EXCELENCE 0.11.18 | Flyout 0.2504
+
+Install or update (recommended)
+-------------------------------
+1. Close Flyout. Install MelonLoader separately if necessary.
+2. Open Flyout Mod Manager 2.1.0 (portable or setup edition).
+3. Open Airframe-Excelence-0.11.18-Manager-2.1.zip and verify the game
+   and LocalLow paths. Choose the desired components. Keep their dependencies.
+4. Install / Update and check the log on the next game startup.
+
+Upgrading an older managed installation
+---------------------------------------
+If updating an existing modular test.3 through test.11 installation, open the
+full ZIP directly. If updating a managed single-package release, such as
+0.11.17, first extract and install Migration/Airframe-Excelence-0.11.18-Helper-Migration.zip
+from the full ZIP; then open the full ZIP while Flyout is still closed.
+For the old modular 0.11.18-test.2 layout, install the non-helper Migration ZIP
+first, then the full ZIP. This transfers the old tracked ownership correctly.
+Do not open both migration files for an ordinary upgrade. For an unmanaged
+manual installation, back up and remove only the previous mod's files before
+creating a new managed installation. Keep unrelated mods and saved aircraft.
+
+Components
+----------
+Core / Helper is required by all ten modules: Motors, Propulsion, Gearboxes,
+Wings, Logic, Guns, Blimps, Fuel Tanks, Structures and Rockets.
+The Surface Finishes add-on requires Helper. The NATO and Non-NATO Nozzle Packs
+require Propulsion. The base Propulsion module includes Flower, 90-degree Exhaust
+and T-Bullhorn Exhaust. Add-on nozzle choices appear only when their pack is
+installed. The naming and saved selection IDs remain stable. A missing add-on
+temporarily resolves the selection to a stock nozzle until the pack is restored.
+
+Manual installation
+-------------------
+Use flyout-mod.json as the authoritative folder mapping. Copy the CONTENTS of
+selected components' Mods folders to the game's Mods folder, Modules folders to
+UserData/AirframeExcelence/Modules, Nozzles folders to UserData/AirframeExcelence/Nozzles,
+and Parts folders to the user's LocalLow Flyout/Mods/Parts directory. Keep the
+Helper and required dependencies. Do not copy the component folders themselves
+into Mods. Remove obsolete duplicate FlyoutSystems DLLs; retain unrelated files.
+
+Source and support
+------------------
+The matching Source ZIP contains the GPL-3.0 source and build tools for this mod;
+it is not a runtime mod. See LICENSE, NOTICE and the English Wiki:
+https://github.com/Radio-Active1991/Airframe-excelence/wiki
+
+Created by Radio-Active1991 with assistance from OpenAI ChatGPT / Codex.
