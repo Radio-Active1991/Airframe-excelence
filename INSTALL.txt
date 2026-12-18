@@ -1,19 +1,21 @@
-AIRFRAME EXCELENCE 0.11.18 | Flyout 0.2504
+AIRFRAME EXCELENCE 0.11.19 | Flyout 0.2504
 
 Install or update (recommended)
 -------------------------------
 1. Close Flyout. Install MelonLoader separately if necessary.
 2. Open Flyout Mod Manager 2.1.0 (portable or setup edition).
-3. Open Airframe-Excelence-0.11.18-Manager-2.1.zip and verify the game
+3. Open Airframe-Excelence-0.11.19-Manager-2.1.zip and verify the game
    and LocalLow paths. Choose the desired components. Keep their dependencies.
 4. Install / Update and check the log on the next game startup.
 
 Upgrading an older managed installation
 ---------------------------------------
-If updating an existing modular test.3 through test.11 installation, open the
-full ZIP directly. If updating a managed single-package release, such as
-0.11.17, first extract and install Migration/Airframe-Excelence-0.11.18-Helper-Migration.zip
-from the full ZIP; then open the full ZIP while Flyout is still closed.
+For 0.11.18, 0.11.18-test.3 through test.11 or 0.11.19-test.1 through test.3,
+open the full ZIP directly. Update Propulsion and your enabled nozzle packs
+together. The TF30, Olympus and RB199 are in the NATO Nozzle Pack.
+For a managed single-package version such as 0.11.17, first extract and install
+Migration/Airframe-Excelence-0.11.19-Helper-Migration.zip from the full ZIP.
+Then open the full ZIP while Flyout is still closed.
 For the old modular 0.11.18-test.2 layout, install the non-helper Migration ZIP
 first, then the full ZIP. This transfers the old tracked ownership correctly.
 Do not open both migration files for an ordinary upgrade. For an unmanaged

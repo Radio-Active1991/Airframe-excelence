@@ -1,12 +1,12 @@
 {
   "formatVersion": 2,
   "name": "Airframe Excelence",
-  "version": "0.11.18",
+  "version": "0.11.19",
   "components": [
     {
       "id": "airframe-excelence",
       "name": "Airframe Excelence - Helper",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "mod",
       "install": [
         {
@@ -19,7 +19,7 @@
     {
       "id": "airframe-excelence.motors",
       "name": "Airframe Excelence - Motors",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -33,7 +33,7 @@
     {
       "id": "airframe-excelence.propulsion",
       "name": "Airframe Excelence - Turbines, Bleed, Hydraulics and Stability Assist",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -57,7 +57,7 @@
     {
       "id": "airframe-excelence.gearboxes",
       "name": "Airframe Excelence - Gearboxes (CVT and Motor Gearbox)",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -76,7 +76,7 @@
     {
       "id": "airframe-excelence.wings",
       "name": "Airframe Excelence - Wings",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -90,7 +90,7 @@
     {
       "id": "airframe-excelence.logic",
       "name": "Airframe Excelence - Logic and Sequence Controllers",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -109,7 +109,7 @@
     {
       "id": "airframe-excelence.guns",
       "name": "Airframe Excelence - Guns and Magazines",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -128,7 +128,7 @@
     {
       "id": "airframe-excelence.blimps",
       "name": "Airframe Excelence - Blimps and Gas Systems",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -147,7 +147,7 @@
     {
       "id": "airframe-excelence.fueltanks",
       "name": "Airframe Excelence - Fuel Tanks, Pumps and Valves",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -166,7 +166,7 @@
     {
       "id": "airframe-excelence.structures",
       "name": "Airframe Excelence - Mechanical Parts",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -185,7 +185,7 @@
     {
       "id": "airframe-excelence.rockets",
       "name": "Airframe Excelence - Rockets and RCS",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "module",
       "install": [
         {
@@ -209,7 +209,7 @@
     {
       "id": "airframe-excelence.surfacefinishes",
       "name": "Airframe Excelence - Surface Finishes Add-on",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "plugin",
       "install": [
         {
@@ -228,7 +228,7 @@
     {
       "id": "airframe-excelence.natonozzles",
       "name": "Airframe Excelence - NATO Nozzle Pack",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "plugin",
       "install": [
         {
@@ -242,7 +242,7 @@
     {
       "id": "airframe-excelence.nonnatonozzles",
       "name": "Airframe Excelence - Non-NATO Nozzle Pack",
-      "version": "0.11.18",
+      "version": "0.11.19",
       "kind": "plugin",
       "install": [
         {
