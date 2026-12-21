@@ -2,11 +2,19 @@
 
 Modular aircraft systems, propulsion, procedural wing devices and graphical controllers for **Flyout**.
 
-**Current release: 0.11.19** · **Flyout 0.2504** · **MelonLoader 0.7.3 Open-Beta** · Windows x64 / .NET 6
+**Current release: 0.11.20** · **Flyout 0.2504** · **MelonLoader 0.7.3 Open-Beta** · Windows x64 / .NET 6
 
-[Download release](https://github.com/Radio-Active1991/Airframe-excelence/releases/tag/v0.11.19) · [English Wiki](https://github.com/Radio-Active1991/Airframe-excelence/wiki) · [Report an issue](https://github.com/Radio-Active1991/Airframe-excelence/issues)
+[Download release](https://github.com/Radio-Active1991/Airframe-excelence/releases/tag/v0.11.20) · [English Wiki](https://github.com/Radio-Active1991/Airframe-excelence/wiki) · [Report an issue](https://github.com/Radio-Active1991/Airframe-excelence/issues)
 
-## New in 0.11.19
+## 0.11.20 mechanical parts hotfix
+
+The Linear Servo now checks its own attachment when a flight starts on a stock Hinge. A missing texture or an incompatible add-on can no longer prevent a compatible Mechanical Parts module from showing its controls. [See the fixes](CHANGELOG.md) · [Troubleshoot missing controls](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Troubleshooting#missing-mechanical-controls)
+
+**[Manager package](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Manager-2.1.zip)** for selected components · **[Manual ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Manual.zip)** for all modules and add-ons
+
+Close Flyout and choose one installation method. For a manual installation, extract the ZIP and follow `READ-ME-FIRST.txt`. Copy the contents of `1-Game` beside `Flyout.exe` and the contents of `2-LocalLow` into the Flyout user folder. See the [two destination folders](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Installation#manual-installation).
+
+## Nozzle update in 0.11.19
 
 The TF30 now opens and closes without a step in the outer panels. The RB199 and Olympus 593 have visible mechanisms that move with their reverser buckets. Twelve designs have revised exteriors and thinner edges.
 
@@ -22,13 +30,13 @@ Choose **one** installer edition. Both run the same manager.
 
 | Download | Description |
 | --- | --- |
-| [Portable ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.19/Flyout-Mod-Manager-2.1.0-Portable.zip) | Extract the ZIP and run `FlyoutModInstaller.exe` with its `.config` file beside it. |
-| [Setup EXE](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.19/Flyout-Mod-Manager-2.1.0-Setup.exe) | Install or repair the manager for the current Windows user. |
-| [Airframe Excelence runtime ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.19/Airframe-Excelence-0.11.19-Manager-2.1.zip) | Open this ZIP in the manager to install the mod and selected components. |
+| [Portable ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Flyout-Mod-Manager-2.1.0-Portable.zip) | Extract the ZIP and run `FlyoutModInstaller.exe` with its `.config` file beside it. |
+| [Setup EXE](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Flyout-Mod-Manager-2.1.0-Setup.exe) | Install or repair the manager for the current Windows user. |
+| [Airframe Excelence runtime ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Manager-2.1.zip) | Open this ZIP in the manager to install the mod and selected components. |
 
 Close Flyout, open the runtime ZIP in the manager, confirm the game and user-data folders and select the components you want. The manager uses the included `flyout-mod.json` manifest. The Manager requires Windows 10/11 and .NET Framework 4.8. Install MelonLoader separately.
 
-**Updating from 0.11.18?** Open the full runtime ZIP directly. Update the Helper, all installed modules and your enabled add-ons together. To use the TF30, Olympus or RB199, enable **Turbines, Bleed, Hydraulics and Stability Assist** and **NATO Nozzle Pack**.
+**Updating from 0.11.18, 0.11.19 or a 0.11.20 test build?** Open the full runtime ZIP directly. Update the Helper, all installed modules and your enabled add-ons together. For the Linear Servo, Spring Bearing and Spring Damper, select **Mechanical Parts**. To use the TF30, Olympus or RB199, enable **Turbines, Bleed, Hydraulics and Stability Assist** and **NATO Nozzle Pack**.
 
 **Updating from 0.11.17 or an older managed single-package release?** First install the `Helper-Migration` ZIP inside the full runtime ZIP's `Migration` folder, then install the full ZIP while Flyout remains closed. See the [installation guide](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Installation) and [Manager guide](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Flyout-Mod-Manager).
 
@@ -45,17 +53,17 @@ Close Flyout, open the runtime ZIP in the manager, confirm the game and user-dat
 | Guns | Existing in-game gun and magazine options |
 | Blimps | Lift cells and gas storage |
 | Fuel Tanks | Editable tanks, pumps and valves |
-| Structures | Spring bearings, dampers and linear servos |
+| Mechanical Parts (Structures) | Spring bearings, dampers and linear servos |
 | Rockets | Existing in-game rocket and RCS parts |
 | Surface Finishes | Optional material finishes |
 | NATO / Non-NATO Nozzle Packs | Optional cosmetic nozzle packs, both require Propulsion |
 
-The [Parts catalog](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Parts) lists the placeable parts. Use the Manager for selective installs so dependent components are retained. For manual installs, follow the [folder mapping](flyout-mod.json) and [installation instructions](INSTALL.txt).
+The [Parts catalog](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Parts) lists the placeable parts. Use the Manager for selective installs so dependent components are retained. The [installation instructions](INSTALL.txt) cover both packages.
 
 ## License and corresponding source
 
-**GPL-3.0** — see [LICENSE](LICENSE). The repository contains finished component files and documentation. The separate matching [Source ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.19/Airframe-Excelence-0.11.19-Source.zip) includes mod source, build scripts, tests and original asset tools. Do not install the Source ZIP as a mod. Flyout, MelonLoader and native game assets are not redistributed.
+**GPL-3.0** — see [LICENSE](LICENSE). The repository contains finished component files and documentation. The separate matching [Source ZIP](https://github.com/Radio-Active1991/Airframe-excelence/releases/download/v0.11.20/Airframe-Excelence-0.11.20-Source.zip) includes mod source, build scripts, tests and original asset tools. Do not install the Source ZIP as a mod. Flyout, MelonLoader and native game assets are not redistributed.
 
-These models and animations are artwork for Flyout. The [release notes](https://github.com/Radio-Active1991/Airframe-excelence/releases/tag/v0.11.19) describe the offline checks and tested game version.
+These models and animations are artwork for Flyout. The [release notes](https://github.com/Radio-Active1991/Airframe-excelence/releases/tag/v0.11.20) describe the offline checks and tested game version.
 
 Created by **Radio-Active1991**, with development, debugging and documentation assistance from **OpenAI ChatGPT / Codex**. Previously named Flyout Systems.

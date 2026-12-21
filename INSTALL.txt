@@ -1,20 +1,20 @@
-AIRFRAME EXCELENCE 0.11.19 | Flyout 0.2504
+AIRFRAME EXCELENCE 0.11.20 | Flyout 0.2504
 
 Install or update (recommended)
 -------------------------------
 1. Close Flyout. Install MelonLoader separately if necessary.
 2. Open Flyout Mod Manager 2.1.0 (portable or setup edition).
-3. Open Airframe-Excelence-0.11.19-Manager-2.1.zip and verify the game
+3. Open Airframe-Excelence-0.11.20-Manager-2.1.zip and verify the game
    and LocalLow paths. Choose the desired components. Keep their dependencies.
 4. Install / Update and check the log on the next game startup.
 
 Upgrading an older managed installation
 ---------------------------------------
-For 0.11.18, 0.11.18-test.3 through test.11 or 0.11.19-test.1 through test.3,
-open the full ZIP directly. Update Propulsion and your enabled nozzle packs
-together. The TF30, Olympus and RB199 are in the NATO Nozzle Pack.
+For 0.11.20-test.1, 0.11.20-test.2, 0.11.19, 0.11.18 or other builds
+with the current modular layout, open the full ZIP directly. Update the Helper and all installed components
+together. For the Linear Servo, enable Mechanical Parts.
 For a managed single-package version such as 0.11.17, first extract and install
-Migration/Airframe-Excelence-0.11.19-Helper-Migration.zip from the full ZIP.
+Migration/Airframe-Excelence-0.11.20-Helper-Migration.zip from the full ZIP.
 Then open the full ZIP while Flyout is still closed.
 For the old modular 0.11.18-test.2 layout, install the non-helper Migration ZIP
 first, then the full ZIP. This transfers the old tracked ownership correctly.
@@ -34,17 +34,22 @@ temporarily resolves the selection to a stock nozzle until the pack is restored.
 
 Manual installation
 -------------------
-Use flyout-mod.json as the authoritative folder mapping. Copy the CONTENTS of
-selected components' Mods folders to the game's Mods folder, Modules folders to
-UserData/AirframeExcelence/Modules, Nozzles folders to UserData/AirframeExcelence/Nozzles,
-and Parts folders to the user's LocalLow Flyout/Mods/Parts directory. Keep the
-Helper and required dependencies. Do not copy the component folders themselves
-into Mods. Remove obsolete duplicate FlyoutSystems DLLs; retain unrelated files.
+For a full manual installation, download Airframe-Excelence-0.11.20-Manual.zip
+from the GitHub release. Close Flyout and back up your previous mod files.
+Make sure MelonLoader is installed. Extract the ZIP to a temporary folder.
+1. Copy Mods and UserData from 1-Game into the folder containing Flyout.exe.
+2. Copy Mods from 2-LocalLow into
+   %USERPROFILE%\AppData\LocalLow\Stonext Games\Flyout
+Merge folders and replace matching Airframe files. Keep unrelated files.
+Leave the two numbered folders out of the installation. Keep module DLLs in
+UserData\AirframeExcelence\Modules and textures in Mods\FlyoutSystems\Textures.
+Check MelonLoader\Latest.log for "Enabled module: Structures" after restarting.
+If the Manager manages your files, use its package to update all components.
 
 Source and support
 ------------------
-The matching Source ZIP contains the GPL-3.0 source and build tools for this mod;
-it is not a runtime mod. See LICENSE, NOTICE and the English Wiki:
+The matching Source ZIP contains the GPL-3.0 source and build tools for this mod.
+For additional help see LICENSE, NOTICE and the English Wiki at
 https://github.com/Radio-Active1991/Airframe-excelence/wiki
 
 Created by Radio-Active1991 with assistance from OpenAI ChatGPT / Codex.
