@@ -8,7 +8,7 @@ Modular aircraft systems, propulsion, procedural wing devices and graphical cont
 
 ## New in 0.11.21
 
-**[Advanced Wings](WINGS.md)** adds multi-element flaps, automatic slats, droop noses, split drag rudders and working spoilers to the stock wing editor. Select **Helper â†’ Wings â†’ Advanced Wings** in the Manager. Wings still provides the original seven devices on its own.
+**[Advanced Wings](WINGS.md)** adds multi-element flaps, automatic slats, droop noses, split drag rudders and working spoilers to the stock wing editor. Select **Helper → Wings → Advanced Wings** in the Manager. Wings still provides the original seven devices on its own.
 
 ![Moving slat and curved wing nose at three positions](Images/Slat-C.png)
 

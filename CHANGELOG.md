@@ -1,6 +1,6 @@
 # Release notes
 
-## 0.11.21 â€” Advanced Wings, controllers and fuel valves
+## 0.11.21 — Advanced Wings, controllers and fuel valves
 
 - **[Advanced Wings](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Wing-Devices)** adds double- and triple-slotted Fowler flaps, Zap flaps, variable camber flaps, split drag rudders, droop noses, automatic slats and an upper panel with Spoiler and Spoileron modes. Install the optional module under **Wings**. The seven original devices remain available with Wings alone.
 - **Wing geometry and motion.** Leading-edge slots and automatic slats now expose a rounded fixed nose with a longer upper lip on the moving slat. Mirrored and tapered edges keep their shape. The new guide rails use sliding carriages and optional two-piece fairings. You can set the deployment and retraction rates separately.
