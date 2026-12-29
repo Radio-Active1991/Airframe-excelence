@@ -1,20 +1,21 @@
-AIRFRAME EXCELENCE 0.11.20 | Flyout 0.2504
+AIRFRAME EXCELENCE 0.11.21 | Flyout 0.2504
 
 Install or update (recommended)
 -------------------------------
 1. Close Flyout. Install MelonLoader separately if necessary.
 2. Open Flyout Mod Manager 2.1.0 (portable or setup edition).
-3. Open Airframe-Excelence-0.11.20-Manager-2.1.zip and verify the game
+3. Open Airframe-Excelence-0.11.21-Manager-2.1.zip and verify the game
    and LocalLow paths. Choose the desired components. Keep their dependencies.
 4. Install / Update and check the log on the next game startup.
 
 Upgrading an older managed installation
 ---------------------------------------
-For 0.11.20-test.1, 0.11.20-test.2, 0.11.19, 0.11.18 or other builds
-with the current modular layout, open the full ZIP directly. Update the Helper and all installed components
-together. For the Linear Servo, enable Mechanical Parts.
+For 0.11.20, 0.11.19, 0.11.18 or test builds with the current modular layout,
+open the full ZIP directly. Update the Helper and all installed components
+together. Select Logic and Sequence Controllers for the two logic units.
+Stability Assist belongs to Turbines, Bleed, Hydraulics and Stability Assist.
 For a managed single-package version such as 0.11.17, first extract and install
-Migration/Airframe-Excelence-0.11.20-Helper-Migration.zip from the full ZIP.
+Migration/Airframe-Excelence-0.11.21-Helper-Migration.zip from the full ZIP.
 Then open the full ZIP while Flyout is still closed.
 For the old modular 0.11.18-test.2 layout, install the non-helper Migration ZIP
 first, then the full ZIP. This transfers the old tracked ownership correctly.
@@ -24,8 +25,12 @@ creating a new managed installation. Keep unrelated mods and saved aircraft.
 
 Components
 ----------
-Core / Helper is required by all ten modules: Motors, Propulsion, Gearboxes,
-Wings, Logic, Guns, Blimps, Fuel Tanks, Structures and Rockets.
+Helper supports ten base modules including Wings. Advanced Wings appears
+under Wings. It needs both Helper and Wings from this same version.
+The separate Advanced-Wings ZIP is for adding that module to an existing
+matching installation. Use the full Manager ZIP for a version upgrade.
+For a control guide and a test checklist, open WINGS.md in the ZIP.
+
 The Surface Finishes add-on requires Helper. The NATO and Non-NATO Nozzle Packs
 require Propulsion. The base Propulsion module includes Flower, 90-degree Exhaust
 and T-Bullhorn Exhaust. Add-on nozzle choices appear only when their pack is
@@ -34,7 +39,7 @@ temporarily resolves the selection to a stock nozzle until the pack is restored.
 
 Manual installation
 -------------------
-For a full manual installation, download Airframe-Excelence-0.11.20-Manual.zip
+For a full manual installation, download Airframe-Excelence-0.11.21-Manual.zip
 from the GitHub release. Close Flyout and back up your previous mod files.
 Make sure MelonLoader is installed. Extract the ZIP to a temporary folder.
 1. Copy Mods and UserData from 1-Game into the folder containing Flyout.exe.
@@ -53,3 +58,15 @@ For additional help see LICENSE, NOTICE and the English Wiki at
 https://github.com/Radio-Active1991/Airframe-excelence/wiki
 
 Created by Radio-Active1991 with assistance from OpenAI ChatGPT / Codex.
+
+Fuel Links Valve
+----------------
+Select Fuel Tanks, Pumps and Valves with the matching Helper. On the valve,
+open the standard Valve control input and assign a stock or custom axis.
+The valve opens at 50% or above. With no axis assigned, Valve open controls
+the initial state as before. In flight, the individual toggle, its key and
+F8 override the axis until the next threshold crossing. F8 closes all valves.
+
+Maximum flow is 1 kg/s at unit size and 4 kg/s at double size on all three
+axes. Flow limit scales that maximum. Actual flow decreases as the fill
+percentages approach each other and stops when the tanks are balanced.

@@ -1,5 +1,16 @@
 # Release notes
 
+## 0.11.21 â€” Advanced Wings, controllers and fuel valves
+
+- **[Advanced Wings](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Wing-Devices)** adds double- and triple-slotted Fowler flaps, Zap flaps, variable camber flaps, split drag rudders, droop noses, automatic slats and an upper panel with Spoiler and Spoileron modes. Install the optional module under **Wings**. The seven original devices remain available with Wings alone.
+- **Wing geometry and motion.** Leading-edge slots and automatic slats now expose a rounded fixed nose with a longer upper lip on the moving slat. Mirrored and tapered edges keep their shape. The new guide rails use sliding carriages and optional two-piece fairings. You can set the deployment and retraction rates separately.
+- **Spoiler response.** Drag builds smoothly as the panels rise. The lift reduction is limited by the wing's positive lift. Paired panels avoid the extra pitch impulse while differential panels retain roll authority.
+- **[Fuel Links Valve](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Fuel-and-Tanks)** keeps the selected size in flight. Assign a stock or custom axis to **Valve control**. A value of 50% or higher opens it. Manual control and F8 take priority until the input crosses the threshold again.
+- **[Controllers](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Parts#controller-models)** have new housings, bare metal handles, connectors and catalog previews. Existing placements, mass, paint groups and saved controls carry over.
+- **[Performance](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Performance-and-Compatibility)** improves tank lookup and moving slat clearance checks. The Logic Processor sets up only the ports in use. The Sequence Controller and Stability Assist skip repeated channel work.
+
+From 0.11.20 or a 0.11.21 test build, open the full Manager ZIP and update the Helper and all installed components together. The separate Advanced Wings ZIP requires the 0.11.21 Helper and Wings. The full manual ZIP includes all 15 components. See [Installation](https://github.com/Radio-Active1991/Airframe-excelence/wiki/Installation).
+
 ## 0.11.20 — Mechanical parts hotfix
 
 - **Linear Servo on a stock Hinge.** Fixed a startup issue that could detach the entire servo as soon as a flight or ground test began. Spring Bearings and Spring Dampers use the same corrected attachment check. Existing spring, damping and force settings are unchanged.
